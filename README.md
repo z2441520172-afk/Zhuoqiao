@@ -1,38 +1,82 @@
-# 桌桥 Zhuoqiao
+<p align="center">
+  <a href="https://zhuoqiao.deed.page/"><img width="100%" src="docs/Zhuoqiao-cover.jpg" alt="桌桥 Zhuoqiao — AI 改稿，你来定稿。核对数字、日期与承诺，保留原意。"></a>
+</p>
 
-**AI 改稿，你来定稿。**
+<p align="center">
+  <a href="https://zhuoqiao.deed.page/?new=1#try"><img width="28%" alt="开始审改 · Open app" src="docs/start.png"></a> &nbsp;
+  <a href="https://zhuoqiao.deed.page/?demo=check#try"><img width="28%" alt="在线体验 · Try demo" src="docs/demo.png"></a> &nbsp;
+  <a href="https://github.com/z2441520172-afk/Zhuoqiao/raw/refs/heads/main/Zhuoqiao-Web-0.4.5-beta.6.zip"><img width="28%" alt="离线下载 · Offline ZIP" src="docs/offline.png"></a>
+</p>
 
-原文写着「12,000 元，30 天内支付」，改稿里却成了「18,000 元，15 天内支付」。桌桥把金额和期限放在原句上方，让你逐处决定哪些改动可以留下。
+<p align="center">
+  <strong>桌桥 Zhuoqiao</strong>　·　Word / Markdown / TXT　·　无需登录　·　浏览器本地处理<br>
+  <a href="https://zhuoqiao.deed.page/tour.html">图文指南</a>　/　<a href="https://zhuoqiao.deed.page/?demo=word#try">Word 表格示例</a>　/　<a href="docs/README.md">English</a>
+</p>
 
-[体验重点核对](https://zhuoqiao.deed.page/?demo=check#try)　 [试试 Word 表格审改](https://zhuoqiao.deed.page/?demo=word#try)　 [导入自己的稿件](https://zhuoqiao.deed.page/?new=1#try)　 [English guide](https://zhuoqiao.deed.page/tour.html?lang=en)
+<br>
 
-![桌桥高亮服务费、交付日期和承诺用语的变化，右侧呈现定稿](review.jpg)
+<img width="100%" src="docs/part1.png" alt="01　改稿里，哪些意思变了？">
 
-## 先试一次
+**“初稿预计周五发出”变成了“初稿保证周四发出”。** 一句话，交期提早了一天，预计也变成了承诺。
 
-1. 打开 [交付确认单](https://zhuoqiao.deed.page/?demo=check#try)。五处改动中有四处被标为重点。
-2. 点击「重点保留原文」。金额、期限、发布条件和负责人沿用原稿，普通措辞的润色仍保留。
-3. 点击「撤回选择」，再试着只改交付日期。点击「关注词」可输入人名、项目名和专业术语，多个词用逗号分隔。
+桌桥把两版稿件放在一起，标出值得核对的地方。保留原来的承诺，采用更自然的表达，再导出一份新文件。
 
-## 离线使用
+<a href="https://zhuoqiao.deed.page/?demo=check#try"><img width="100%" src="docs/review-flow.gif" alt="桌桥实际操作演示。采用金额修改，批量保留重点项原文，再撤回这次选择。"></a>
 
-下载 [Zhuoqiao.html](Zhuoqiao.html) 并在浏览器中打开。如果 GitHub 显示文件内容，点击 **Download raw file** 保存到电脑。也可以下载 [离线压缩包](Zhuoqiao-Web-0.4.5-beta.6.zip)，完整解压后打开 Zhuoqiao 文件夹中的 index.html。
+[**亲自试一次 →**](https://zhuoqiao.deed.page/?demo=check#try)　打开交付确认单，点「重点保留原文」。金额、交期、发布条件和负责人恢复原样，“欢迎与我们联系”这句润色仍然保留。
 
-离线版无需账号、联网或 API 密钥。比较、重点提示和文档导出均在本机完成。关闭或刷新前请导出定稿。校验值见 [SHA256SUMS.txt](SHA256SUMS.txt)。
+<br>
 
-## 支持范围
+<img width="100%" src="docs/part2.png" alt="02　让定稿留在自己手里">
 
-| 输入 | 处理方式 |
-|---|---|
-| TXT 和 Markdown | 导入或粘贴两版文字，逐行取舍。UTF-8 文本上限 256 KiB。导入文件后可保留原文 BOM 和统一换行。 |
-| Word DOCX | 支持普通正文和表格内的文字，导出副本沿用原稿格式。文件上限 8 MiB，正文上限 256 KiB，最多 160 个改动段落。两版需保持段落顺序、数量和表格结构一致。 |
+| 你在审什么 | 可以先看哪里 | 打开示例 |
+| :--- | :--- | :--- |
+| 商务条款 | 金额、付款期限、否定词和承诺用语 | [交付确认单 ↗](https://zhuoqiao.deed.page/?demo=check#try) |
+| 双语文档 | 表格里的日期、正文和英文导语 | [Word 稿件 ↗](https://zhuoqiao.deed.page/?demo=word#try) |
+| 会议纪要 | 交付安排、评审时间和负责人 | [项目周会 ↗](https://zhuoqiao.deed.page/?demo=meeting#try) |
+| 参数文件 | 数值和单位，逐行决定是否采用 | [采集配置 ↗](https://zhuoqiao.deed.page/?demo=config#try) |
 
-重点提示按本地规则检查数字、单位、日期、比较符、否定和承诺等变化，可能漏标或误标，仍需核对全文。批量选择影响匹配的整行或整段。导出的 Word 可能保留原稿图片、页眉页脚和元数据，分享前请自行检查。请先处理批注、修订与复杂域，受保护文件请使用组织授权的应用处理。
+<details>
+<summary><strong>看一份保留交稿时间的 Word 定稿</strong></summary>
 
-## Review revised drafts locally
+<br>
+<img width="100%" src="docs/word-review.jpg" alt="左侧比较四处文字修改，右侧表格保留周五中午的原定交稿时间。">
 
-Compare two versions of a document and keep the edits you want. The [interactive sample](https://zhuoqiao.deed.page/?demo=check#try) highlights changes to a fee, a deadline, a publication restriction and a contact. Use the filter to check those edits first. You can undo a batch in one step.
+[打开同一份示例](https://zhuoqiao.deed.page/?demo=word#try)，输入“周五”找到表格中的交期。试着切换「保留原文」与「采用改稿」，右侧预览会同步更新。
 
-The interface is in Chinese. See the [English walkthrough](https://zhuoqiao.deed.page/tour.html?lang=en) for the Word example. Save **Zhuoqiao.html** to run it offline. Drafts stay in the browser and are not saved after a refresh. Review flags are rule-based and can miss changes. For DOCX, keep the original paragraph order and table structure.
+</details>
 
-This repository distributes the browser edition, screenshots and usage notes. See [third-party notices](THIRD-PARTY-NOTICES.txt) for bundled library licenses.
+<details>
+<summary><strong>如何检查人名、项目名和术语？</strong></summary>
+
+点击「关注词」，用逗号分隔本次要核对的词。搜索与「只看重点」可以叠加。批量选择会影响匹配的整行或整段，点「撤回选择」可撤回上一步。
+
+标记依据本地规则，可能漏报或误报。请结合上下文核对全文，尤其留意数字归属和承诺对象。
+
+</details>
+
+<br>
+
+<img width="100%" src="docs/part3.png" alt="03　选择适合你的版本">
+
+| 版本 | 使用方法 |
+| :--- | :--- |
+| [**在线审改**](https://zhuoqiao.deed.page/?new=1#try) | 粘贴两版文字或拖入文件。在浏览器中完成比较，刷新前请导出。 |
+| [**离线单文件**](Zhuoqiao.html) | 在 GitHub 文件页点击 **Download raw file**，保存后双击打开。无需安装和联网。 |
+| [**离线轻量包**](Zhuoqiao-Web-0.4.5-beta.6.zip) | 完整解压，打开 Zhuoqiao 文件夹中的 index.html。轻量界面，保留审改和导出功能。 |
+| [**Windows x64**](https://zhuoqiao.deed.page/#download) | TXT 和 Markdown 可在批准后备份、写回或撤销。联网版需 Node.js 24 x64 和 npm，内测版未签名。 |
+
+<details>
+<summary><strong>文件格式、限制和隐私</strong></summary>
+
+- **Word** 支持 8 MiB 内的普通 DOCX 正文和表格，每次最多审改 160 个改动段落。请保持两版非空段落的顺序、数量和表格结构一致。请先处理修订、批注、域和手动换行等复杂内容。
+- **TXT 和 Markdown** 支持 UTF-8。导入原稿会沿用原有 BOM 与统一的 LF 或 CRLF 换行。所有格式的正文上限为 256 KiB。
+- **本地处理**。桌桥的网页版不上传正文。Word 副本沿用原稿的样式、图片、页眉页脚和文档属性，分享前请核对。受保护的文件请用组织授权的应用处理。
+
+</details>
+
+---
+
+<p align="center"><strong>Zhuoqiao</strong>　·　0.4.5 Beta 6<br>
+<a href="https://zhuoqiao.deed.page/">官网</a>　 /　<a href="https://zhuoqiao.deed.page/tour.html?lang=en">English walkthrough</a>　 /　<a href="SHA256SUMS.txt">校验值</a>　 /　<a href="THIRD-PARTY-NOTICES.txt">第三方声明</a>　 /　<a href="https://github.com/z2441520172-afk/Zhuoqiao/issues">反馈问题</a></p>
+
